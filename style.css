@@ -1,0 +1,55 @@
+header{
+    background-color: #06668C;  
+    margin: 0;
+    padding: 0.2%;
+    display: flex;
+    justify-content: center;
+}
+body{
+    background-color: #679436;
+    margin: 0;
+    text-align: center;
+}
+.search-bar{
+    background-color: #427AA1;
+    border-radius: 7px;
+    text-align: center;
+    margin-left: auto;
+}
+.droite{
+    margin-left: auto;
+    background-color: #427AA1;
+    padding-left: 0.5%;
+    padding-right: 0.5%;
+    border-radius: 7px;
+}
+.logo{
+    font-weight: 900;
+    font-style: italic;
+    margin: 0;
+    background-color: #427AA1;
+    padding-left: 0.5%;
+    padding-right: 0.5%;
+    border-radius: 7px;
+}
+.main-commande{
+    background-color: #A4BD01;
+    text-align: center;
+    width: 70%;
+    margin-top: 10%;
+    margin-left: 15%;
+    border-radius: 10px;
+    padding: 5px;
+
+    H1{
+        font-style: italic;
+        margin-top: 0;
+		margin-bottom:0;
+    }
+}
+.sub{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: lighter;
+    font-style: italic;
+}
