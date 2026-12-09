@@ -1,0 +1,61 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abazone</title>
+    <link rel="stylesheet" href="css abazon accueil.css">
+
+</head>
+<body>
+    <header class="top-bar">
+        <button class="menu-icon" onclick="toggleMenu()"><img src="/home/nys/document/Boulot/NSI/Abazon/icons8-menu.svg" id="burger"></button>
+        <a href="projet Abazon.html" id="btn-logo"><img src="/home/nys/document/Boulot/NSI/Abazon/abazone_text.svg" class="logo"></a>
+        <div class="search-bar">
+            <img src="/home/nys/document/Boulot/NSI/Abazon/loupe.svg" id="loupe">
+            <input placeholder="Rechercher sur Abazon" id="recherche"></input>
+        </div>
+        <button class="panier"><img src="/home/nys/document/Boulot/NSI/Abazon/cart.svg" id="caddie"></button>
+
+        <!-- ============================
+            Menu latéral caché
+            Il apparaît seulement quand la classe "open" est ajoutée via JS
+        ============================= -->
+        <nav id="side-menu" class="side-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#footer">À propos</a></li>
+                <li><a href="page1.html">Une autre page</a></li>
+                <li><a href="#Contacts">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div>
+    <p id="rubrique1" class="rubrique">
+        <h1>Accueil</h1>
+        <h2>Cat A</h2>
+        <h2>Cat B</h2>
+        <h2>Cat C</h2>
+        <h2>Cat D</h2>
+    </p>
+
+
+
+
+
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("side-menu").classList.toggle("open");
+        }
+
+        document.querySelectorAll('#side-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
+            });
+        });
+    </script>
+</body>
+</html>
+
