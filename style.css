@@ -134,7 +134,7 @@ header{
     display: block;
 }
 
-.main-commande{
+.main{
     padding: 10px;
     margin-top: 50px;
     margin-left: auto;
@@ -177,7 +177,7 @@ form input{
     border-color: var(--dore);   
 }
 .pourb{
-    width: 50px;
+    
 }
 .Abazone{
     color: #36745B;

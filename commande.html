@@ -24,10 +24,10 @@
             </ul>
         </nav>
     </header>
-    <div class="main-commande">
+    <div class="main">
         <H1>Procédez au payement</H1>
         <p class="sub">Faites chauffer la carte</p>
-        <form style="margin-left: 10px;"action="./paye.php">
+        <form style="margin-left: 10px;"action="./paye.php" method="post">
             <h3>Informations de payement : </h3>
             Nom et prénom: <br>
             <input type="text" name="name" required><br>
@@ -38,13 +38,13 @@
             Code secret: <br>
             <input type="password" name="cardpass" required>
             <br>
-            Pourboire: <br><input type="number" min="25" value="0" name="pourb" class="pourb" id="pourb" required>€ <br>
+            Pourboire: <br><input type="number" min="0" step="0.01"value="25.00" name="pourb" class="pourb" id="pourb" required>€ <br>
             <input class="payer" type="submit" value="Payer">
+            recevoir le colis: <input type="checkbox" name="recevoir">
         </form>
     </div>
     <script>
-        document.getElementById("pourb").value = 0
+        document.getElementById("pourb").value = 25.00
     </script>
-
 </body>
 </html>
