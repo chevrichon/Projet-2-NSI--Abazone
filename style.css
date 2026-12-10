@@ -168,8 +168,17 @@ header{
     border-color: #E5B86A;
     border-radius: 10px;
     padding: 4px 30px;
+    font-size: larger;
+    width: 100%;
 }
 
 form input{
     border-radius: 10px;
+    border-color: var(--dore);   
+}
+.pourb{
+    width: 50px;
+}
+.Abazone{
+    color: #36745B;
 }

@@ -38,11 +38,13 @@
             Code secret: <br>
             <input type="password" name="cardpass" required>
             <br>
-            <input type="number" min="10" value="0" name="pourb" class="pourb">
+            Pourboire: <br><input type="number" min="25" value="0" name="pourb" class="pourb" id="pourb" required>€ <br>
             <input class="payer" type="submit" value="Payer">
         </form>
     </div>
-
+    <script>
+        document.getElementById("pourb").value = 0
+    </script>
 
 </body>
 </html>
