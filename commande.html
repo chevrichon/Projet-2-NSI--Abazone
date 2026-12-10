@@ -7,24 +7,39 @@
 </head>
 <body>
     <header class="top-bar">
-        <div class="logo">
-            Abazone
+        <button class="menu-icon" onclick="toggleMenu()"><img src="./icons8-menu.svg" id="burger"></button>
+        <a href="projet Abazon.html" id="btn-logo"><img src="./abazone_text.svg" class="logo"></a>
+        <div class="search-bar">
+            <img src="./loupe.svg" id="loupe">
+            <input placeholder="Rechercher sur Abazon" id="recherche"></input>
         </div>
-        <input class="search-bar" placeholder="Rechercher sur Abazon"></input>
-        <button class="droite">🛒</button>
+        <button class="panier"><img src="./cart.svg" id="caddie"></button>
+
+        <nav id="side-menu" class="side-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#footer">À propos</a></li>
+                <li><a href="page1.html">Une autre page</a></li>
+                <li><a href="#Contacts">Contacts</a></li>
+            </ul>
+        </nav>
     </header>
     <div class="main-commande">
         <H1>Procédez au payement</H1>
         <p class="sub">Faites chauffer la carte</p>
-        <form>
+        <form style="margin-left: 10px;"action="action payement">
+            <h3>Informations de payement : </h3>
             Nom et prénom: <br>
-            <input type="text" name="name"><br>
+            <input type="text" name="name" required><br>
             Adresse de livraison: <br>
-            <input type="text" name="addr"><br>
+            <input type="text" name="addr" required><br>
             Numero de téléphone: <br>
-            <input type="tel"> <br>
+            <input type="tel" required> <br>
             Code secret: <br>
-            <input type="password" name="cardpass">
+            <input type="password" name="cardpass" required>
+            <br>
+            <input type="number" min="10" value="0" name="pourb" class="pourb">
+            <input class="payer" type="submit" value="Payer">
         </form>
     </div>
 
