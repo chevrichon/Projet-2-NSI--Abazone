@@ -190,8 +190,28 @@ header{
     margin: 5px;
 }
 
-
-
+.php_titre {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+.séparation {
+    margin: 0;
+    border-style: dashed;
+    border-width: 2px;
+    border-color: #e5b86abe;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.acpi {
+    margin-top: 3%;
+    margin-left: 2.5%;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
 
 
 /* = Version smartphone (tout média dont la largeur est <=600px) = */
