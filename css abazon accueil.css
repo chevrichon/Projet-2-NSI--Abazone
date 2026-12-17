@@ -214,6 +214,24 @@ header{
 }
 
 
+
+
+.footer {
+    background-color: #173D32;
+    height: 20px;
+    margin: 0;
+    margin-top: 1.5%;
+    padding: 0.5%;
+    display: flex;
+    justify-content: right;
+}
+.pdp {
+    color: black;
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+}
+
 /* = Version smartphone (tout média dont la largeur est <=600px) = */
 @media (max-width: 600px) {
 
