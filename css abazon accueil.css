@@ -3,10 +3,18 @@ body
     font-family: Arial, Verdana, Impact, sans-serif;
     background-color: #F8F5EC;
     margin: 0;
+    min-height: 100vh;
     text-align: left;
     display: flex;
     flex-direction: column;
 }
+
+html{
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
 :root {
     --foret: #173D32;
     --vert: #36745B;
@@ -23,7 +31,6 @@ header{
     display: flex;
     justify-content: center;
 }
-
 .menu-icon {
     z-index: 1000;     
     color: black;
@@ -36,8 +43,8 @@ header{
     border: none; 
 }
 #burger {
-    width: 40;
-    height: 40;
+    width: 40px;
+    height: 40px;
 }
 
 #btn-logo {
@@ -133,21 +140,19 @@ header{
 .side-menu {
     position: fixed;
     top: 0;
-    left: -280px;           /* menu invisible : déplacé hors écran */
+    left: -280px;
     width: 280px;
     height: 100%;
     background: #173D32;
-    padding-top: 60px;      /* espace en haut pour ne pas coller */
-    transition: 0.3s;       /* animation fluide */
+    padding-top: 60px;
+    transition: 0.3s;
     z-index: 999;
 }
 
-/* Quand le menu reçoit la classe .open → il apparaît */
 .side-menu.open {
     left: 0;
 }
 
-/* Style des liens dans le menu */
 .side-menu ul {
     list-style: none;
     margin: 0;
@@ -237,12 +242,10 @@ header{
     margin-bottom: 0;
 }
 
-
-
-
 footer {
     background-color: #173D32;
     width: 100%;
+    margin-top: auto;
 }
 .pdp {
     color: var(--dore);
@@ -251,10 +254,7 @@ footer {
     margin: 0;
 }
 
-/* = Version smartphone (tout média dont la largeur est <=600px) = */
 @media (max-width: 600px) {
-
-    /* Réduit l’espace dans la zone hero */
     .hero {
         padding: 50px 10px;
     }
