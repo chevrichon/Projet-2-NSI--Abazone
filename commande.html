@@ -3,7 +3,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abazone</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="css abazon accueil.css">
 </head>
 <body>
     <header class="top-bar">
@@ -45,6 +45,15 @@
     </div>
     <script>
         document.getElementById("pourb").value = 25.00
+        function toggleMenu() {
+            document.getElementById("side-menu").classList.toggle("open");
+        }
+
+        document.querySelectorAll('#side-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
+            });
+        });
     </script>
 </body>
 </html>

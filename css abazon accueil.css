@@ -45,6 +45,7 @@ header{
 #burger {
     width: 40px;
     height: 40px;
+    margin-top: 5px;
 }
 
 #btn-logo {
@@ -177,7 +178,7 @@ header{
 }
 
 .row {
-    padding: 1%;
+    justify-content: space-evenly;
     display: flex;
     flex-direction: row;
 }
