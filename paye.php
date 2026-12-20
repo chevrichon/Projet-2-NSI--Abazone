@@ -25,7 +25,9 @@
         </nav>
     </header>
     <div class="main">
-        <?<php></php>
+        <?php 
+            
+        ?>
     </div>
     
 </body>

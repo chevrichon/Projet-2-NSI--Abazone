@@ -42,7 +42,7 @@ header{
     margin-left: 1%;
     z-index: 1000;
 }
-.logo{
+.logop,.logom{
     z-index: 1000;
     margin: 0;
     margin-left: 1%;
@@ -50,12 +50,22 @@ header{
     width: 200px;
     height: 50px;
 }
-
+.logom{
+    display: none;
+}
+@media (max-width: 700px) {
+    .logop{
+        display: none;
+    }
+    .logom{
+        display: block;
+    }
+}
 .search-bar{
     background-color: #36745B;
     border-radius: 50px;
     text-align: left;
-    margin-left: 18%;
+    margin-left: auto;
     margin-top: 0.25%;
     margin-bottom: 0.25%;
     border: none;
