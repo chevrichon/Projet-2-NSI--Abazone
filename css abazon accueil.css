@@ -181,6 +181,7 @@ header{
     justify-content: space-evenly;
     display: flex;
     flex-direction: row;
+    margin-bottom: 10px;
 }
 .cat {
     margin: 1%;
@@ -247,6 +248,7 @@ footer {
     background-color: #173D32;
     width: 100%;
     margin-top: auto;
+    padding: 15px;
 }
 .pdp {
     color: var(--dore);
