@@ -9,7 +9,10 @@
 <body>
     <header class="top-bar">
         <button class="menu-icon" onclick="toggleMenu()"><img src="image/icons8-menu.svg" id="burger"></button>
-        <a href="projet Abazon.html" id="btn-logo"><img src="image/abazone_text.svg" class="logo"></a>
+        <a href="projet Abazon.html" id="btn-logo">
+            <img src="image/abazone_text.svg" class="logop">
+            <img src="image/abazone_text_mobile.svg" class="logom">
+        </a>
         <div class="search-bar">
             <img src="image/loupe.svg" id="loupe">
             <form action="barre_de_recherche.php" method="post" class="recherche">
@@ -20,10 +23,6 @@
         <button class="panier"><img src="image/cart.svg" id="caddie"></button>
 
 
-        <!-- ============================
-            Menu latéral caché
-            Il apparaît seulement quand la classe "open" est ajoutée via JS
-        ============================= -->
         <nav id="side-menu" class="side-menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
