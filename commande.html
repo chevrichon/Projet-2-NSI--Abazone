@@ -2,7 +2,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abazone</title>
+    <title>Abazone - Payement</title>
     <link rel="stylesheet" href="css abazon accueil.css">
 </head>
 <body>
@@ -15,25 +15,32 @@
         <div class="search-bar">
             <img src="image/loupe.svg" id="loupe">
             <form action="barre_de_recherche.php" method="post" class="recherche">
-                <input name="nom" placeholder="Rechercher sur Abazon" class="recherche"></input>
+                <input name="nom" placeholder="Rechercher sur Abazone" class="recherche"></input>
             </form>
         </div>
-        <button class="favori"><img src="image/favorite.svg" id="caddie"></button>
-        <button class="panier"><img src="image/cart.svg" id="caddie"></button>
+        <div class="panier">
+            <p id="total">0€</p>
+        </div>
+        <a href="panier.html">
+            <img src="image/cart.svg" class="panier">
+        </a>
 
-
+        <!-- ============================
+            Menu latéral caché
+            Il apparaît seulement quand la classe "open" est ajoutée via JS
+        ============================= -->
         <nav id="side-menu" class="side-menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="#footer">Panier</a></li>
-                <li><a href="page1.html">Recherche</a></li>
-                <li><a href="#Contacts">Favoris</a></li>
+                <li><a href="panier.html">Panier</a></li>
+                <li><a href="commande.html">Payer</a></li>
             </ul>
         </nav>
     </header>
     <div class="main-commande">
         <H1>Procédez au payement</H1>
         <p class="sub">Faites chauffer la carte</p>
+        <p id="tcommande" >Total de la commande:</p>
         <form style="margin-left: 10px;"action="paye.php" method="POST">
             <h3>Informations de payement : </h3>
             Nom et prénom: <br>
@@ -47,10 +54,18 @@
             <br>
             Pourboire: <br><input onfocus="pbfocus()" type="number" min="0" value="0" step="0.000001" name="pourb" class="pourb" id="pourb" >€ <br>
             <input class="payer" type="submit" value="Payer">
-            Recevoir le colis<input onclick="verifier();" id="Recevoir" type="checkbox" name="livrer">
+            Recevoir le colis<input onclick="verifier();" id="Recevoir" value=true type="checkbox" name="livrer">
         </form>
     </div>
     <script>
+        if(localStorage.getItem("total")&& localStorage.getItem("total") >0 &&!Number.isNaN(localStorage.getItem("total"))){
+            document.getElementById("tcommande").textContent = "Total de la commande: " + localStorage.getItem("total") + "€"
+        }
+        else{
+            alert("Veuillez remplir le panier d'abord")
+            window.location.replace("index.html");
+        }
+        
         document.getElementById("pourb").value = 50
         function pbfocus() {
             document.getElementById("addr").focus()
@@ -74,15 +89,10 @@
             }
         }
     
-        function toggleMenu() {
-            document.getElementById("side-menu").classList.toggle("open");
-        }
-
-        document.querySelectorAll('#side-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
-            });
-        });
     </script>
+    <footer class="footer">
+        <p class="pdp">&copy; 2026 Abazone. page créée par Thoméré Hugo.</p>
+    </footer>
 </body>
+<script src="menu.js"></script>
 </html>

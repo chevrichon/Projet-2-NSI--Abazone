@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css abazon accueil.css">
-    <title>Document</title>
+    <title>Abazone - Boutique</title>
 </head>
 <body>
     <header class="top-bar">
@@ -16,25 +16,34 @@
         <div class="search-bar">
             <img src="image/loupe.svg" id="loupe">
             <form action="barre_de_recherche.php" method="post" class="recherche">
-                <input name="nom" placeholder="Rechercher sur Abazon" class="recherche"></input>
+                <input name="nom" placeholder="Rechercher sur Abazone" class="recherche"></input>
             </form>
         </div>
-        <button class="favori"><img src="image/favorite.svg" id="caddie"></button>
-        <button class="panier"><img src="image/cart.svg" id="caddie"></button>
+        <div class="panier">
+            <p id="total">0€</p>
+        </div>
+        <a href="panier.html">
+            <img src="image/cart.svg" class="panier">
+        </a>
 
-
+        <!-- ============================
+            Menu latéral caché
+            Il apparaît seulement quand la classe "open" est ajoutée via JS
+        ============================= -->
         <nav id="side-menu" class="side-menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="#footer">Panier</a></li>
-                <li><a href="page1.html">Recherche</a></li>
-                <li><a href="#Contacts">Favoris</a></li>
+                <li><a href="panier.html">Panier</a></li>
+                <li><a href="commande.html">Payer</a></li>
             </ul>
         </nav>
     </header>
     <div class="main-commande" id="main">
            
     </div>
+    <footer class="footer">
+        <p class="pdp">&copy; 2026 Abazone. page créée par Thoméré Hugo.</p>
+    </footer>
 </body>
 <script>
     function creer(cat){
@@ -67,7 +76,9 @@
             console.log("afafa")
             localStorage.setItem("total",prix)
         }
+        reloadprice()
     }
     creer("<?php echo($_POST["cat"]) ?>")
 </script>
+<script src="menu.js"></script>
 </html>

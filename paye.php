@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Document</title>
+    <title>Abazone - Commande</title>
     <link rel="stylesheet" href="css abazon accueil.css">
 </head>
 <body>
@@ -15,29 +15,35 @@
         <div class="search-bar">
             <img src="image/loupe.svg" id="loupe">
             <form action="barre_de_recherche.php" method="post" class="recherche">
-                <input name="nom" placeholder="Rechercher sur Abazon" class="recherche"></input>
+                <input name="nom" placeholder="Rechercher sur Abazone" class="recherche"></input>
             </form>
         </div>
-        <button class="favori"><img src="image/favorite.svg" id="caddie"></button>
-        <button class="panier"><img src="image/cart.svg" id="caddie"></button>
+        <div class="panier">
+            <p id="total">0€</p>
+        </div>
+        <a href="panier.html">
+            <img src="image/cart.svg" class="panier">
+        </a>
 
-
+        <!-- ============================
+            Menu latéral caché
+            Il apparaît seulement quand la classe "open" est ajoutée via JS
+        ============================= -->
         <nav id="side-menu" class="side-menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="#footer">Panier</a></li>
-                <li><a href="page1.html">Recherche</a></li>
-                <li><a href="#Contacts">Favoris</a></li>
+                <li><a href="panier.html">Panier</a></li>
+                <li><a href="commande.html">Payer</a></li>
             </ul>
         </nav>
     </header>
     <div class="main-commande" id="main">
         <h1>La commande a été éffectuée</h1>
-
         <p class="sub" id="sub">
         <?php 
             if($_POST["livrer"]) {
                 echo"Votre colis sera livré dans ";
+                
             }
             else {
                 echo"Votre colis ne sera pas livré.";                
@@ -46,6 +52,7 @@
         ?>
         </p>
         <script>
+            localStorage.setItem("total","0")
             let temps = 10
             async function lancer() {
                 while(true){
@@ -73,23 +80,17 @@
                 console.log("ab")
 
             }
-            if (<?php echo($_POST["livrer"]) ?>){
-                lancer()
 
-            }
+            <?php 
+                if($_POST["livrer"]) {
+                    echo"lancer()";  
+                }
+            ?>
         </script>
     </div>
-        <script>
-        function toggleMenu() {
-            document.getElementById("side-menu").classList.toggle("open");
-        }
-
-        document.querySelectorAll('#side-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
-            });
-        });
-
-    </script>
+    <footer class="footer">
+        <p class="pdp">&copy; 2026 Abazone. page créée par Thoméré Hugo.</p>
+    </footer>
 </body>
+<script src="menu.js"></script>
 </html>
