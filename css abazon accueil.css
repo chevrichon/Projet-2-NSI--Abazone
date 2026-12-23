@@ -317,3 +317,25 @@ form input{
     color: red;
     margin-bottom: 5px;
 }
+.non{
+    display: none;
+}
+.dboutique{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    border-bottom: #E5B86A dashed;
+    margin-bottom: 10px;
+    padding: 5px;
+    align-items: center;
+}
+.iboutique{
+    height: 100px;
+    width: 100px;
+}
+.bboutique{
+    background-color: #36745B;
+    color: #E5B86A;
+    border-radius: 10px;
+    height: min-content;
+}

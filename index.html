@@ -39,18 +39,18 @@
     </header>
 
     <div class="row">
-        <div class="cat">
+        <div class="cat" onclick="redirpage('jeu de société')"s>
             <h3>Jeux de société :</h3>
             <div class="divimage">
                 <img src="image/jeu de société1.png" class="image">
                 <img src="image/jeu de société2.png" class="image">
             </div>
-            <div class="divimage">
-                <img src="image/jeu de société3.webp" class="image">
+            <div class="divimage" >
+                <img src="image/jeu de société3.png" class="image">
                 <img src="image/jeu de société4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('high-tech')">
             <h3>High-tech :</h3>
             <div class="divimage">
                 <img src="image/high-tech1.png" class="image">
@@ -61,7 +61,7 @@
                 <img src="image/high-tech4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('cuisine')">
             <h3>Cuisine :</h3>
             <div class="divimage">
                 <img src="image/cuisine1.png" class="image">
@@ -72,7 +72,7 @@
                 <img src="image/cuisine4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('accessoires')">
             <h3>Accessoires :</h3>
             <div class="divimage">
                 <img src="image/accessoires1.png" class="image">
@@ -86,7 +86,7 @@
     </div>
 
     <div class="row">
-        <div class="cat">
+        <div class="cat" onclick="redirpage('console')">
             <h3>Console :</h3>
             <div class="divimage">
                 <img src="image/console1.png" class="image">
@@ -97,7 +97,7 @@
                 <img src="image/console4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('bijoux')">
             <h3>Bijoux :</h3>
             <div class="divimage">
                 <img src="image/bijoux1.png" class="image">
@@ -108,7 +108,7 @@
                 <img src="image/bijoux4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('noel')">
             <h3>Noël :</h3>
             <div class="divimage">
                 <img src="image/noel1.png" class="image">
@@ -119,7 +119,7 @@
                 <img src="image/noel4.png" class="image">
             </div>
         </div>
-        <div class="cat">
+        <div class="cat" onclick="redirpage('elecmenag')">
             <h3>Electro ménager :</h3>
             <div class="divimage">
                 <img src="image/elecmenag1.png" class="image">
@@ -132,6 +132,9 @@
 
         </div>
     </div>
+    <form class="non" id="form" action="boutique.php" method="post">
+        <input type="text" id="valcat" value="anc"  name="cat">
+    </form>
 
 
     <script>
@@ -144,6 +147,11 @@
                 document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
             });
         });
+
+        function redirpage(cat){
+            document.getElementById("valcat").value= cat
+            document.getElementById("form").submit()
+        }
     </script>
     <footer class="footer">
         <p class="pdp">&copy; 2026 Abazone. page créée par Nys Titouan.</p>
