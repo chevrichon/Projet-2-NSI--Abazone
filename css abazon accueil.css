@@ -180,6 +180,20 @@ header{
     display: block;
 }
 
+.logo_lettre{
+    border: none;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    margin-top: 150px;
+    margin-left: 37px;
+}
+#logo_menu{
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+}
+
 .row {
     justify-content: space-evenly;
     display: flex;
