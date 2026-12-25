@@ -56,7 +56,7 @@
                 <img src="image/jeu de société2.png" class="image">
             </div>
             <div class="divimage">
-                <img src="image/jeu de société3.webp" class="image">
+                <img src="image/jeu de société3.png" class="image">
                 <img src="image/jeu de société4.png" class="image">
             </div>
         </div>
@@ -94,6 +94,9 @@
             </div>
         </div>
     </div>
+    <footer class="footer">
+        <p class="pdp">&copy; 2026 Abazone. page créée par Nys Titouan.</p>
+    </footer>
 
 
     <script>
