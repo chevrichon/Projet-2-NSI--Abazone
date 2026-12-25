@@ -95,9 +95,18 @@
         </div>
     </div>
 
-    <footer class="footer">
-        <p class="pdp">&copy; 2026 Abazone. page créée par Thoméré Hugo.</p>
-    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("side-menu").classList.toggle("open");
+        }
+
+        document.querySelectorAll('#side-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById("side-menu").classList.remove("open"); <!-- = supprime la classe Open donc left n'est plus à 0 mais -250px = -->
+            });
+        });
+    </script>
 </body>
 <script src="menu.js"></script>
 </html>
